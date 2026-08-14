@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono-tape: "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans-body: "Space Grotesk", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #d8d2c2;
+  font-family: var(--font-sans-body);
+}
+
+@keyframes printLine {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tape-line {
+  animation: printLine 220ms ease-out;
+}
+
+@keyframes keyPress {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(2px); }
+  100% { transform: translateY(0); }
+}
+
+.key-press {
+  animation: keyPress 120ms ease-out;
+}
